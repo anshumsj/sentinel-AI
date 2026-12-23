@@ -1,0 +1,6 @@
+{
+  "name":"sentinelai-demo",
+  "private":true,
+  "engines":{"node":">=24"},
+  "scripts":{"start":"node server.mjs","test":"node --test test.mjs"}
+}
